@@ -1,4 +1,4 @@
-#version 430
+#version 460
 
 layout (location = 0) in vec2 position;
 layout (location = 1) in float colorAttr;  // optional: for varying color by generation or position

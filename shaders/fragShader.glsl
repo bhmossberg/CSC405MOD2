@@ -1,4 +1,4 @@
-#version 430
+#version 460
 
 in float vColorFactor;
 out vec4 color;
